@@ -5,7 +5,8 @@ chcp 65001
 
 GETリクエスト送信
 ```
-curl -v  http://localhost:8080/information/api/fetch/all
+curl -v  http://localhost:8080/information/fetch/all
+curl -v  http://localhost:8080/information/fetch/a@foxbit.co.jp
 ```
 
 POSTリクエスト送信
